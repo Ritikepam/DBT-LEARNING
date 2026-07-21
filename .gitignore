@@ -1,0 +1,36 @@
+# ----------------------------
+# Python
+# ----------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+
+# Python version file
+.python-version
+
+# Environment variables
+.env
+
+# ----------------------------
+# VS Code
+# ----------------------------
+.vscode/
+
+# ----------------------------
+# dbt generated artifacts
+# ----------------------------
+dbt_learning/target/
+dbt_learning/logs/
+dbt_learning/dbt_packages/
+
+# ----------------------------
+# Misc
+# ----------------------------
+.DS_Store
+Thumbs.db
+logs/
